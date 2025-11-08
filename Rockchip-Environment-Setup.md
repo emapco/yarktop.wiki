@@ -8,9 +8,8 @@ Install Mali GPU drivers from [tsukumijima/libmali-rockchip](https://github.com/
 
 For the Orange Pi 5 Plus with an Arm Mali-G610 GPU, download and install `libmali-valhall-g610-g24p0-gbm_1.9-1_arm64.deb`.
 
-## RKNN Library
-
-Download the RKNN Runtime (`librknnrt`) from [airockchip/rknn-toolkit2](https://github.com/airockchip/rknn-toolkit2/blob/master/rknpu2/runtime/Linux/librknn_api/aarch64/librknnrt.so). Then copy the downloaded `librknnrt.so` file to the `/usr/lib/` directory.
+## RKNN Runtime
+Install `RKNN Runtime` using [Pelochus's](https://github.com/Pelochus) [rknn-toolkit2 install script](https://github.com/Pelochus/ezrknn-toolkit2/blob/3780dd7e3f1b96f9f76533ac0bbcde1dd268c5ad/install.sh#L15)
 
 ## NPU/RGA Drivers
 
